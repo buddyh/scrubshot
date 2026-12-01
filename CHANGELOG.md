@@ -7,6 +7,8 @@ and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-01
+
 ### Fixed
 
 - Small or faint text that the leak check could read but the find pass missed
@@ -77,5 +79,6 @@ and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
   parallel, about 20-30% faster per screenshot with byte-identical output.
   `SCRUBSHOT_TIMING=1` prints per-phase timings.
 
-[Unreleased]: https://github.com/buddyh/scrubshot/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/buddyh/scrubshot/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/buddyh/scrubshot/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/buddyh/scrubshot/releases/tag/v0.1.0

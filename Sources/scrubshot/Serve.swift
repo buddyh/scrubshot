@@ -6,7 +6,7 @@ import ScrubshotCore
 
 // Globals the serve routes read live here, not in main.swift: top-level values in main.swift are only set
 // once the script runs, so a test that imports the module would see them uninitialized.
-let version = "0.1.0"
+let version = "0.1.1"
 let defaultRulesPath = FileManager.default.homeDirectoryForCurrentUser
     .appendingPathComponent(".config/scrubshot/rules.json").path
 let imageExtensions: Set<String> = ["png", "jpg", "jpeg", "heic", "tiff", "tif", "gif", "bmp"]
